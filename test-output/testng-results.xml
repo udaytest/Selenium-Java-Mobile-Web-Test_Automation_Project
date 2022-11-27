@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="38" passed="34" failed="2" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2022-11-26T16:11:32 IST" name="Testing Medicare Application" finished-at="2022-11-26T16:14:39 IST" duration-ms="186983">
+    <groups>
+      <group name="test-public">
+        <method signature="MedicareAboutTest.validateContent(java.lang.String)[pri:0, instance:med.webtest.MedicareAboutTest@449a4f23]" name="validateContent" class="med.webtest.MedicareAboutTest"/>
+        <method signature="MedicareAboutTest.validateHeading(java.lang.String)[pri:0, instance:med.webtest.MedicareAboutTest@449a4f23]" name="validateHeading" class="med.webtest.MedicareAboutTest"/>
+        <method signature="MedicareContactTest.validateContent(java.lang.String)[pri:0, instance:med.webtest.MedicareContactTest@78e4deb0]" name="validateContent" class="med.webtest.MedicareContactTest"/>
+        <method signature="MedicareContactTest.validateHeading(java.lang.String)[pri:0, instance:med.webtest.MedicareContactTest@78e4deb0]" name="validateHeading" class="med.webtest.MedicareContactTest"/>
+        <method signature="MedicareHomeTest.validateCategoryList(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" name="validateCategoryList" class="med.webtest.MedicareHomeTest"/>
+        <method signature="MedicareHomeTest.validateMoreProductsMpCount(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" name="validateMoreProductsMpCount" class="med.webtest.MedicareHomeTest"/>
+        <method signature="MedicareHomeTest.validateMoreProductsMvCount(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" name="validateMoreProductsMvCount" class="med.webtest.MedicareHomeTest"/>
+        <method signature="MedicareHomeTest.validateMostPurchasedProductCount(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" name="validateMostPurchasedProductCount" class="med.webtest.MedicareHomeTest"/>
+        <method signature="MedicareHomeTest.validateMostViewedProductCount(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" name="validateMostViewedProductCount" class="med.webtest.MedicareHomeTest"/>
+        <method signature="MedicareLoginTest.validateUserLoginSucess(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareLoginTest@15bb5034]" name="validateUserLoginSucess" class="med.webtest.MedicareLoginTest"/>
+        <method signature="MedicareSignupTest.validateSignupNewUser(java.util.HashMap)[pri:0, instance:med.webtest.MedicareSignupTest@7d0b7e3c]" name="validateSignupNewUser" class="med.webtest.MedicareSignupTest"/>
+        <method signature="MedicareViewProductTest.validateViewProductCategory(java.util.HashMap)[pri:0, instance:med.webtest.MedicareViewProductTest@6e9175d8]" name="validateViewProductCategory" class="med.webtest.MedicareViewProductTest"/>
+      </group> <!-- test-public -->
+      <group name="test-admin">
+        <method signature="MedicareAdminTest.validateAddCategory(java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" name="validateAddCategory" class="med.webtest.MedicareAdminTest"/>
+        <method signature="MedicareAdminTest.validateAddProduct(java.util.HashMap)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" name="validateAddProduct" class="med.webtest.MedicareAdminTest"/>
+        <method signature="MedicareAdminTest.validateEditProduct(java.util.HashMap)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" name="validateEditProduct" class="med.webtest.MedicareAdminTest"/>
+      </group> <!-- test-admin -->
+      <group name="test-user">
+        <method signature="MedicareUserCheckoutTest.addProductCart(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" name="addProductCart" class="med.webtest.MedicareUserCheckoutTest"/>
+        <method signature="MedicareUserCheckoutTest.validateProductCart(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" name="validateProductCart" class="med.webtest.MedicareUserCheckoutTest"/>
+        <method signature="MedicareUserCheckoutTest.validateProductFinalConf(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" name="validateProductFinalConf" class="med.webtest.MedicareUserCheckoutTest"/>
+        <method signature="MedicareUserCheckoutTest.validateOrderPlacedInfo()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" name="validateOrderPlacedInfo" class="med.webtest.MedicareUserCheckoutTest"/>
+        <method signature="MedicareUserTest.validateCartInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" name="validateCartInformation" class="med.webtest.MedicareUserTest"/>
+        <method signature="MedicareUserTest.validateCartNumbers(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" name="validateCartNumbers" class="med.webtest.MedicareUserTest"/>
+      </group> <!-- test-user -->
+    </groups>
+    <test started-at="2022-11-26T16:11:32 IST" name="Regression" finished-at="2022-11-26T16:14:39 IST" duration-ms="186983">
+      <class name="med.webtest.MedicareAboutTest">
+        <test-method is-config="true" signature="beforeAboutMethod()[pri:0, instance:med.webtest.MedicareAboutTest@449a4f23]" started-at="2022-11-26T16:11:37 IST" name="beforeAboutMethod" finished-at="2022-11-26T16:11:39 IST" duration-ms="2239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeAboutMethod -->
+        <test-method signature="validateContent(java.lang.String)[pri:0, instance:med.webtest.MedicareAboutTest@449a4f23]" started-at="2022-11-26T16:11:39 IST" name="validateContent" data-provider="about-paragraph" finished-at="2022-11-26T16:11:39 IST" duration-ms="29" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[This is an about us page]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateContent -->
+        <test-method signature="validateHeading(java.lang.String)[pri:0, instance:med.webtest.MedicareAboutTest@449a4f23]" started-at="2022-11-26T16:11:39 IST" name="validateHeading" data-provider="about-heading" finished-at="2022-11-26T16:11:39 IST" duration-ms="23" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[About Us]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateHeading -->
+        <test-method is-config="true" signature="afterAboutMethod()[pri:0, instance:med.webtest.MedicareAboutTest@449a4f23]" started-at="2022-11-26T16:11:39 IST" name="afterAboutMethod" finished-at="2022-11-26T16:11:39 IST" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterAboutMethod -->
+      </class> <!-- med.webtest.MedicareAboutTest -->
+      <class name="med.webtest.MedicareUserTest">
+        <test-method is-config="true" signature="beforeMedicareUserMethod()[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:26 IST" name="beforeMedicareUserMethod" finished-at="2022-11-26T16:12:28 IST" duration-ms="2544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserMethod -->
+        <test-method signature="validateCartInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:28 IST" name="validateCartInformation" data-provider="user-cartinfo" finished-at="2022-11-26T16:12:30 IST" duration-ms="1941" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[₹ 0.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your Cart is Empty]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[/medicare/cart/show]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCartInformation -->
+        <test-method is-config="true" signature="afterMedicareUserMethod()[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:30 IST" name="afterMedicareUserMethod" finished-at="2022-11-26T16:12:32 IST" duration-ms="2227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserMethod()[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:32 IST" name="beforeMedicareUserMethod" finished-at="2022-11-26T16:12:35 IST" duration-ms="2505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserMethod -->
+        <test-method signature="validateCartNumbers(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:35 IST" name="validateCartNumbers" data-provider="user-cartammount" finished-at="2022-11-26T16:12:39 IST" duration-ms="4430" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{pageNumber=1, expCartBdgTot=₹ 22.0, expSubtotal=₹ 22.0 /-, productBrand=Cipla, expDelPdtConf=Your Cart is Empty, productName=Combiflame, dropdownSelectValue=5, expProductBrand=Cipla, expTotal=₹ 22.0/-, pdtCheckoutQty=1, productQty=50, expCartBdgQty=1, rowNumber=2, expProductPrice=₹ 22.0 /-, productPrice=₹ 22, expProductDesc=An antipyretic medicine used for fever, expProductName=Combiflame}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCartNumbers -->
+        <test-method is-config="true" signature="afterMedicareUserMethod()[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:39 IST" name="afterMedicareUserMethod" finished-at="2022-11-26T16:12:41 IST" duration-ms="2163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserMethod()[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:41 IST" name="beforeMedicareUserMethod" finished-at="2022-11-26T16:12:44 IST" duration-ms="2469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserMethod -->
+        <test-method signature="validateCartNumbers(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:44 IST" name="validateCartNumbers" data-provider="user-cartammount" finished-at="2022-11-26T16:12:50 IST" duration-ms="6090" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{pageNumber=1, expCartBdgTot=₹ 66.0, expSubtotal=₹ 66.0 /-, productBrand=Cipla, expDelPdtConf=Your Cart is Empty, productName=Combiflame, dropdownSelectValue=5, expProductBrand=Cipla, expTotal=₹ 66.0/-, pdtCheckoutQty=3, productQty=50, expCartBdgQty=1, rowNumber=2, expProductPrice=₹ 22.0 /-, productPrice=₹ 22, expProductDesc=An antipyretic medicine used for fever, expProductName=Combiflame}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCartNumbers -->
+        <test-method is-config="true" signature="afterMedicareUserMethod()[pri:0, instance:med.webtest.MedicareUserTest@4b741d6d]" started-at="2022-11-26T16:12:50 IST" name="afterMedicareUserMethod" finished-at="2022-11-26T16:12:52 IST" duration-ms="2090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserMethod -->
+      </class> <!-- med.webtest.MedicareUserTest -->
+      <class name="med.webtest.MedicareLoginTest">
+        <test-method is-config="true" signature="beforeMedicareLoginMethod()[pri:0, instance:med.webtest.MedicareLoginTest@15bb5034]" started-at="2022-11-26T16:12:17 IST" name="beforeMedicareLoginMethod" finished-at="2022-11-26T16:12:18 IST" duration-ms="1105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareLoginMethod -->
+        <test-method signature="validateUserLoginSucess(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareLoginTest@15bb5034]" started-at="2022-11-26T16:12:18 IST" name="validateUserLoginSucess" data-provider="medicare-loginsucess" finished-at="2022-11-26T16:12:21 IST" duration-ms="2649" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kn@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kavita Nigam]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserLoginSucess -->
+        <test-method is-config="true" signature="afterMedicareLoginMethod()[pri:0, instance:med.webtest.MedicareLoginTest@15bb5034]" started-at="2022-11-26T16:12:21 IST" name="afterMedicareLoginMethod" finished-at="2022-11-26T16:12:21 IST" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareLoginMethod -->
+        <test-method is-config="true" signature="beforeMedicareLoginMethod()[pri:0, instance:med.webtest.MedicareLoginTest@15bb5034]" started-at="2022-11-26T16:12:21 IST" name="beforeMedicareLoginMethod" finished-at="2022-11-26T16:12:22 IST" duration-ms="1133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareLoginMethod -->
+        <test-method signature="validateUserLoginSucess(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareLoginTest@15bb5034]" started-at="2022-11-26T16:12:22 IST" name="validateUserLoginSucess" data-provider="medicare-loginsucess" finished-at="2022-11-26T16:12:25 IST" duration-ms="3282" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[vk@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Vikas Kashyap]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserLoginSucess -->
+        <test-method is-config="true" signature="afterMedicareLoginMethod()[pri:0, instance:med.webtest.MedicareLoginTest@15bb5034]" started-at="2022-11-26T16:12:25 IST" name="afterMedicareLoginMethod" finished-at="2022-11-26T16:12:25 IST" duration-ms="258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareLoginMethod -->
+      </class> <!-- med.webtest.MedicareLoginTest -->
+      <class name="med.webtest.MedicareHomeTest">
+        <test-method is-config="true" signature="beforeMedicareHomeMethod()[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:32 IST" name="beforeMedicareHomeMethod" finished-at="2022-11-26T16:11:36 IST" duration-ms="4092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareHomeMethod -->
+        <test-method signature="validateCategoryList(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="validateCategoryList" data-provider="medicare-categorylist" finished-at="2022-11-26T16:11:37 IST" duration-ms="33" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Antipyretics]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCategoryList -->
+        <test-method signature="validateCategoryList(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="validateCategoryList" data-provider="medicare-categorylist" finished-at="2022-11-26T16:11:37 IST" duration-ms="25" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Analgesics]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCategoryList -->
+        <test-method signature="validateCategoryList(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="validateCategoryList" data-provider="medicare-categorylist" finished-at="2022-11-26T16:11:37 IST" duration-ms="26" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Antibiotics]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCategoryList -->
+        <test-method signature="validateCategoryList(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="validateCategoryList" data-provider="medicare-categorylist" finished-at="2022-11-26T16:11:37 IST" duration-ms="25" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[udaytestcategory1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCategoryList -->
+        <test-method signature="validateMoreProductsMpCount(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="validateMoreProductsMpCount" data-provider="medicare-products-Moreproductscount" finished-at="2022-11-26T16:11:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[show/all/products]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Medicare - All Products]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[6 entries]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateMoreProductsMpCount -->
+        <test-method signature="validateMoreProductsMvCount(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="validateMoreProductsMvCount" data-provider="medicare-products-Moreproductscount" finished-at="2022-11-26T16:11:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[show/all/products]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Medicare - All Products]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[6 entries]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateMoreProductsMvCount -->
+        <test-method signature="validateMostPurchasedProductCount(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="validateMostPurchasedProductCount" data-provider="medicare-products-mostpurchasedcount" finished-at="2022-11-26T16:11:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateMostPurchasedProductCount -->
+        <test-method signature="validateMostViewedProductCount(java.lang.String)[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="validateMostViewedProductCount" data-provider="medicare-products-mostviewedcount" finished-at="2022-11-26T16:11:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateMostViewedProductCount -->
+        <test-method is-config="true" signature="afterMedicareHomeMethod()[pri:0, instance:med.webtest.MedicareHomeTest@54c5a2ff]" started-at="2022-11-26T16:11:37 IST" name="afterMedicareHomeMethod" finished-at="2022-11-26T16:11:37 IST" duration-ms="122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareHomeMethod -->
+      </class> <!-- med.webtest.MedicareHomeTest -->
+      <class name="med.webtest.MedicareSignupTest">
+        <test-method is-config="true" signature="beforeMedicareHomeMethod()[pri:0, instance:med.webtest.MedicareSignupTest@7d0b7e3c]" started-at="2022-11-26T16:11:42 IST" name="beforeMedicareHomeMethod" finished-at="2022-11-26T16:11:43 IST" duration-ms="1111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareHomeMethod -->
+        <test-method signature="validateSignupNewUser(java.util.HashMap)[pri:0, instance:med.webtest.MedicareSignupTest@7d0b7e3c]" started-at="2022-11-26T16:11:43 IST" name="validateSignupNewUser" data-provider="signup-newuser" finished-at="2022-11-26T16:12:17 IST" duration-ms="33745" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{lastName=Waghamare, country=India, expContact=12345678, expCityZip=Pune, city=Pune, postalCode=412308, password=12345, expHeading=Welcome, expLoginName=Uday Waghamare, contactNumber=12345678, expCountry=India, confirmPassword=12345, selectRole=User, state=Maharashtra, expState=Maharashtra, email=udaytest1997@gmail.com, expEmail=udaytest1997@gmail.com, expRole=USER, expAddr2=Kumar Park Infinia Society, expName=Uday Waghamare, expAddr1=Amanora Park Town, expDesc=email address as username to login, firstName=Uday , addrLine2=Kumar Park Infinia Society, expPara=medicare, addrLine1=Amanora Park Town, expLogoutUrl=/medicare/login?logout}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //input[@id='country'] (tried for 30 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //input[@id='country'] (tried for 30 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+at med.webpages.TestPageBase.waitForPageToBeVisible(TestPageBase.java:46)
+at med.webpages.MedicareSignupPage.validateSignUpNewUser(MedicareSignupPage.java:110)
+at med.webtest.MedicareSignupTest.validateSignupNewUser(MedicareSignupTest.java:46)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='country']"}
+  (Session info: chrome=107.0.5304.122)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'ACER-NITRO-5', ip: '192.168.50.58', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 107.0.5304.122, chrome: {chromedriverVersion: 107.0.5304.62 (1eec40d3a576..., userDataDir: C:\Users\kiran\AppData\Loca...}, goog:chromeOptions: {debuggerAddress: localhost:54046}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:virtualAuthenticators: true}
+Session ID: 1849b5b2d1be6a397a6582f581ebed42
+*** Element info: {Using=xpath, value=//input[@id='country']}
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:205)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:201)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+... 31 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateSignupNewUser -->
+        <test-method is-config="true" signature="afterMedicareHomeMethod()[pri:0, instance:med.webtest.MedicareSignupTest@7d0b7e3c]" started-at="2022-11-26T16:12:17 IST" name="afterMedicareHomeMethod" finished-at="2022-11-26T16:12:17 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareHomeMethod -->
+      </class> <!-- med.webtest.MedicareSignupTest -->
+      <class name="med.webtest.MedicareUserCheckoutTest">
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:12:52 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:12:55 IST" duration-ms="2583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="addProductCart(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:12:55 IST" name="addProductCart" data-provider="user-addproduct-cart" finished-at="2022-11-26T16:12:57 IST" duration-ms="2390" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, productBrand=Cipla, productQty=50, rowNumber=2, productName=Combiflame, productPrice=₹ 22}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductCart -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:12:57 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:12:59 IST" duration-ms="2138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:12:59 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:02 IST" duration-ms="2508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="addProductCart(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:02 IST" name="addProductCart" data-provider="user-addproduct-cart" finished-at="2022-11-26T16:13:04 IST" duration-ms="2376" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, productBrand=Cipla, productQty=80, rowNumber=4, productName=Aceclofenac, productPrice=₹ 42}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductCart -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:04 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:06 IST" duration-ms="2131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:06 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:09 IST" duration-ms="2500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="addProductCart(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:09 IST" name="addProductCart" data-provider="user-addproduct-cart" finished-at="2022-11-26T16:13:12 IST" duration-ms="3151" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, productBrand=Sun Pharma, productQty=65, rowNumber=5, productName=Amoxicillin, productPrice=₹ 54}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductCart -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:12 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:13 IST" duration-ms="1542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:13 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:16 IST" duration-ms="2503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="validateProductCart(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:16 IST" name="validateProductCart" data-provider="user-chkproduct-cart" finished-at="2022-11-26T16:13:18 IST" depends-on-methods="med.webtest.MedicareUserCheckoutTest.addProductCart" duration-ms="2038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{expProductBrand=Cipla, expTotal=₹ 118.0/-, expCartBdgTot=₹ 118.0, expSubtotal=₹ 22.0 /-, expCartBdgQty=3, rowNumber=1, expProductPrice=₹ 22.0 /-, expProductDesc=An antipyretic medicine used for fever, expProductName=Combiflame}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateProductCart -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:18 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:20 IST" duration-ms="1591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:20 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:22 IST" duration-ms="2497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="validateProductCart(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:22 IST" name="validateProductCart" data-provider="user-chkproduct-cart" finished-at="2022-11-26T16:13:24 IST" depends-on-methods="med.webtest.MedicareUserCheckoutTest.addProductCart" duration-ms="2054" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{expProductBrand=Cipla, expTotal=₹ 118.0/-, expCartBdgTot=₹ 118.0, expSubtotal=₹ 42.0 /-, expCartBdgQty=3, rowNumber=2, expProductPrice=₹ 42.0 /-, expProductDesc=A muscle relaxant medicine, expProductName=Aceclofenac}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateProductCart -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:24 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:26 IST" duration-ms="1583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:26 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:28 IST" duration-ms="2548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="validateProductCart(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:28 IST" name="validateProductCart" data-provider="user-chkproduct-cart" finished-at="2022-11-26T16:13:30 IST" depends-on-methods="med.webtest.MedicareUserCheckoutTest.addProductCart" duration-ms="2029" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{expProductBrand=Sun Pharma, expTotal=₹ 118.0/-, expCartBdgTot=₹ 118.0, expSubtotal=₹ 54.0 /-, expCartBdgQty=3, rowNumber=3, expProductPrice=₹ 54.0 /-, expProductDesc=A commonly used antibiotic for bacterial infection, expProductName=Amoxicillin}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateProductCart -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:30 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:32 IST" duration-ms="1655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:32 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:34 IST" duration-ms="2496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="validateProductFinalConf(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:34 IST" name="validateProductFinalConf" data-provider="user-chkoutproduct-sumlst" finished-at="2022-11-26T16:13:41 IST" depends-on-methods="med.webtest.MedicareUserCheckoutTest.validateProductCart, med.webtest.MedicareUserCheckoutTest.addProductCart" duration-ms="6827" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{expFinalTotal=₹ 118.0/-, expProductQty=1, expPurchasePrice=₹ 22.0/-, rowNumber=1, expGrandtotal=₹ 22.0/-, expProductName=Combiflame}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateProductFinalConf -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:41 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:44 IST" duration-ms="2352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:44 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:46 IST" duration-ms="2536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="validateProductFinalConf(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:46 IST" name="validateProductFinalConf" data-provider="user-chkoutproduct-sumlst" finished-at="2022-11-26T16:13:53 IST" depends-on-methods="med.webtest.MedicareUserCheckoutTest.validateProductCart, med.webtest.MedicareUserCheckoutTest.addProductCart" duration-ms="6742" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{expFinalTotal=₹ 118.0/-, expProductQty=1, expPurchasePrice=₹ 42.0/-, rowNumber=2, expGrandtotal=₹ 42.0/-, expProductName=Aceclofenac}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateProductFinalConf -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:53 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:55 IST" duration-ms="2441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:55 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:13:58 IST" duration-ms="2623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="validateProductFinalConf(java.util.HashMap)[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:13:58 IST" name="validateProductFinalConf" data-provider="user-chkoutproduct-sumlst" finished-at="2022-11-26T16:14:05 IST" depends-on-methods="med.webtest.MedicareUserCheckoutTest.validateProductCart, med.webtest.MedicareUserCheckoutTest.addProductCart" duration-ms="6669" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{expFinalTotal=₹ 118.0/-, expProductQty=1, expPurchasePrice=₹ 54.0/-, rowNumber=3, expGrandtotal=₹ 54.0/-, expProductName=Amoxicillin}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateProductFinalConf -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:14:05 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:14:07 IST" duration-ms="2029" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+        <test-method is-config="true" signature="beforeMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:14:07 IST" name="beforeMedicareUserCheckoutMethod" finished-at="2022-11-26T16:14:09 IST" duration-ms="2507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareUserCheckoutMethod -->
+        <test-method signature="validateOrderPlacedInfo()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:14:09 IST" name="validateOrderPlacedInfo" finished-at="2022-11-26T16:14:16 IST" depends-on-methods="med.webtest.MedicareUserCheckoutTest.validateProductCart, med.webtest.MedicareUserCheckoutTest.validateProductFinalConf, med.webtest.MedicareUserCheckoutTest.addProductCart" duration-ms="7185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateOrderPlacedInfo -->
+        <test-method is-config="true" signature="afterMedicareUserCheckoutMethod()[pri:0, instance:med.webtest.MedicareUserCheckoutTest@470734c3]" started-at="2022-11-26T16:14:16 IST" name="afterMedicareUserCheckoutMethod" finished-at="2022-11-26T16:14:18 IST" duration-ms="2005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareUserCheckoutMethod -->
+      </class> <!-- med.webtest.MedicareUserCheckoutTest -->
+      <class name="med.webtest.MedicareAdminTest">
+        <test-method is-config="true" signature="beforeMedicareAdminMethod()[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" started-at="2022-11-26T16:14:18 IST" name="beforeMedicareAdminMethod" finished-at="2022-11-26T16:14:21 IST" duration-ms="2567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareAdminMethod -->
+        <test-method signature="validateAddCategory(java.lang.String,java.lang.String)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" started-at="2022-11-26T16:14:21 IST" name="validateAddCategory" data-provider="admin-addcategory" finished-at="2022-11-26T16:14:28 IST" duration-ms="7193" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[udaytestcategory1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[This is a general medicine category and be available to all.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateAddCategory -->
+        <test-method is-config="true" signature="afterMedicareAdminMethod()[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" started-at="2022-11-26T16:14:28 IST" name="afterMedicareAdminMethod" finished-at="2022-11-26T16:14:30 IST" duration-ms="1489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareAdminMethod -->
+        <test-method is-config="true" signature="beforeMedicareAdminMethod()[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" started-at="2022-11-26T16:14:30 IST" name="beforeMedicareAdminMethod" finished-at="2022-11-26T16:14:32 IST" duration-ms="2568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMedicareAdminMethod -->
+        <test-method signature="validateAddProduct(java.util.HashMap)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" started-at="2022-11-26T16:14:32 IST" name="validateAddProduct" data-provider="admin-addproduct" finished-at="2022-11-26T16:14:38 IST" depends-on-methods="med.webtest.MedicareAdminTest.validateAddCategory" duration-ms="6129" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{pageNumber=2, productBrand=udaytest, fileLocation=/UDWproductimage1.jpg, productName=udaytestproduct1, productCategory=udaytestcategory1, productDesc=This is a test product which can cure most of the issues., dropdownSelectValue=5, expProductBrand=udaytest, expProductQty=1000, productQty=1000, rowNumber=2, expProductPrice=₹ 10, productPrice=10.0, expProductName=udaytestproduct1}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [udaytestproduct1] but found [vitamin]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [udaytestproduct1] but found [vitamin]
+at org.testng.Assert.fail(Assert.java:99)
+at org.testng.Assert.failNotEquals(Assert.java:1037)
+at org.testng.Assert.assertEqualsImpl(Assert.java:140)
+at org.testng.Assert.assertEquals(Assert.java:122)
+at org.testng.Assert.assertEquals(Assert.java:629)
+at org.testng.Assert.assertEquals(Assert.java:639)
+at med.webpages.MedicareViewProductsPage.validateAdminProduct(MedicareViewProductsPage.java:104)
+at med.webpages.MedicareAdminPage.validateAddNewProduct(MedicareAdminPage.java:77)
+at med.webtest.MedicareAdminTest.validateAddProduct(MedicareAdminTest.java:54)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateAddProduct -->
+        <test-method is-config="true" signature="afterMedicareAdminMethod()[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" started-at="2022-11-26T16:14:38 IST" name="afterMedicareAdminMethod" finished-at="2022-11-26T16:14:39 IST" duration-ms="567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMedicareAdminMethod -->
+        <test-method signature="validateEditProduct(java.util.HashMap)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b]" started-at="2022-11-26T16:14:39 IST" name="validateEditProduct" finished-at="2022-11-26T16:14:39 IST" depends-on-methods="med.webtest.MedicareAdminTest.validateAddCategory, med.webtest.MedicareAdminTest.validateAddProduct" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method MedicareAdminTest.validateEditProduct(java.util.HashMap)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b] depends on not successfully finished methods]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method MedicareAdminTest.validateEditProduct(java.util.HashMap)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b] depends on not successfully finished methods
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:102)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateEditProduct -->
+      </class> <!-- med.webtest.MedicareAdminTest -->
+      <class name="med.webtest.MedicareContactTest">
+        <test-method is-config="true" signature="beforeContactMethod()[pri:0, instance:med.webtest.MedicareContactTest@78e4deb0]" started-at="2022-11-26T16:11:39 IST" name="beforeContactMethod" finished-at="2022-11-26T16:11:42 IST" duration-ms="2167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeContactMethod -->
+        <test-method signature="validateContent(java.lang.String)[pri:0, instance:med.webtest.MedicareContactTest@78e4deb0]" started-at="2022-11-26T16:11:42 IST" name="validateContent" data-provider="contact-paragraph" finished-at="2022-11-26T16:11:42 IST" duration-ms="29" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[This is an contact us page]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateContent -->
+        <test-method signature="validateHeading(java.lang.String)[pri:0, instance:med.webtest.MedicareContactTest@78e4deb0]" started-at="2022-11-26T16:11:42 IST" name="validateHeading" data-provider="contact-heading" finished-at="2022-11-26T16:11:42 IST" duration-ms="24" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Contact Us]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateHeading -->
+        <test-method is-config="true" signature="afterContactMethod()[pri:0, instance:med.webtest.MedicareContactTest@78e4deb0]" started-at="2022-11-26T16:11:42 IST" name="afterContactMethod" finished-at="2022-11-26T16:11:42 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterContactMethod -->
+      </class> <!-- med.webtest.MedicareContactTest -->
+      <class name="med.webtest.MedicareViewProductTest">
+        <test-method signature="validateViewProductCategory(java.util.HashMap)[pri:0, instance:med.webtest.MedicareViewProductTest@6e9175d8]" started-at="2022-11-26T16:11:42 IST" name="validateViewProductCategory" data-provider="viewproduct-category" finished-at="2022-11-26T16:11:42 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Cipla, totalPages=1, productQty=50, category=Antipyretics, rowNumber=1, productName=Paracetamol, productPrice=18}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateViewProductCategory -->
+        <test-method signature="validateViewProductCategory(java.util.HashMap)[pri:0, instance:med.webtest.MedicareViewProductTest@6e9175d8]" started-at="2022-11-26T16:11:42 IST" name="validateViewProductCategory" data-provider="viewproduct-category" finished-at="2022-11-26T16:11:42 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Cipla, totalPages=1, productQty=50, category=Antipyretics, rowNumber=2, productName=Combiflame, productPrice=22}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateViewProductCategory -->
+        <test-method signature="validateViewProductCategory(java.util.HashMap)[pri:0, instance:med.webtest.MedicareViewProductTest@6e9175d8]" started-at="2022-11-26T16:11:42 IST" name="validateViewProductCategory" data-provider="viewproduct-category" finished-at="2022-11-26T16:11:42 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Intas, totalPages=1, productQty=20, category=Analgesics, rowNumber=1, productName=Diclofenac, productPrice=30}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateViewProductCategory -->
+        <test-method signature="validateViewProductCategory(java.util.HashMap)[pri:0, instance:med.webtest.MedicareViewProductTest@6e9175d8]" started-at="2022-11-26T16:11:42 IST" name="validateViewProductCategory" data-provider="viewproduct-category" finished-at="2022-11-26T16:11:42 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Cipla, totalPages=1, productQty=80, category=Analgesics, rowNumber=2, productName=Aceclofenac, productPrice=42}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateViewProductCategory -->
+        <test-method signature="validateViewProductCategory(java.util.HashMap)[pri:0, instance:med.webtest.MedicareViewProductTest@6e9175d8]" started-at="2022-11-26T16:11:42 IST" name="validateViewProductCategory" data-provider="viewproduct-category" finished-at="2022-11-26T16:11:42 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Sun Pharma, totalPages=1, productQty=65, category=Antibiotics, rowNumber=1, productName=Amoxicillin, productPrice=54}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateViewProductCategory -->
+        <test-method signature="validateViewProductCategory(java.util.HashMap)[pri:0, instance:med.webtest.MedicareViewProductTest@6e9175d8]" started-at="2022-11-26T16:11:42 IST" name="validateViewProductCategory" data-provider="viewproduct-category" finished-at="2022-11-26T16:11:42 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Sun Pharma, totalPages=1, productQty=45, category=Antibiotics, rowNumber=2, productName=Ciprofloxacin, productPrice=48}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateViewProductCategory -->
+      </class> <!-- med.webtest.MedicareViewProductTest -->
+    </test> <!-- Regression -->
+  </suite> <!-- Testing Medicare Application -->
+</testng-results>

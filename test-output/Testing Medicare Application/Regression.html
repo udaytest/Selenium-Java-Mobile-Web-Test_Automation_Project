@@ -1,0 +1,440 @@
+<html>
+<head>
+<title>TestNG:  Regression</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Regression</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>34/2/1</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Nov 26 16:11:32 IST 2022</td>
+</tr>
+<tr><td>Total time:</td><td>186 seconds (186983 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='med.webtest.MedicareSignupTest.validateSignupNewUser()'><b>validateSignupNewUser</b><br>Test class: med.webtest.MedicareSignupTest<br>Parameters: {lastName=Waghamare, country=India, expContact=12345678, expCityZip=Pune, city=Pune, postalCode=412308, password=12345, expHeading=Welcome, expLoginName=Uday Waghamare, contactNumber=12345678, expCountry=India, confirmPassword=12345, selectRole=User, state=Maharashtra, expState=Maharashtra, email=udaytest1997@gmail.com, expEmail=udaytest1997@gmail.com, expRole=USER, expAddr2=Kumar Park Infinia Society, expName=Uday Waghamare, expAddr1=Amanora Park Town, expDesc=email address as username to login, firstName=Uday , addrLine2=Kumar Park Infinia Society, expPara=medicare, addrLine1=Amanora Park Town, expLogoutUrl=/medicare/login?logout}</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //input[@id=&apos;country&apos;] (tried for 30 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+	at med.webpages.TestPageBase.waitForPageToBeVisible(TestPageBase.java:46)
+	at med.webpages.MedicareSignupPage.validateSignUpNewUser(MedicareSignupPage.java:110)
+	at med.webtest.MedicareSignupTest.validateSignupNewUser(MedicareSignupTest.java:46)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@id=&apos;country&apos;]&quot;}
+  (Session info: chrome=107.0.5304.122)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;ACER-NITRO-5&apos;, ip: &apos;192.168.50.58&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 107.0.5304.122, chrome: {chromedriverVersion: 107.0.5304.62 (1eec40d3a576..., userDataDir: C:\Users\kiran\AppData\Loca...}, goog:chromeOptions: {debuggerAddress: localhost:54046}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:virtualAuthenticators: true}
+Session ID: 1849b5b2d1be6a397a6582f581ebed42
+*** Element info: {Using=xpath, value=//input[@id=&apos;country&apos;]}
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+	at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:205)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:201)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+	... 31 more
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1441014857", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1441014857'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //input[@id=&apos;country&apos;] (tried for 30 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+	at med.webpages.TestPageBase.waitForPageToBeVisible(TestPageBase.java:46)
+	at med.webpages.MedicareSignupPage.validateSignUpNewUser(MedicareSignupPage.java:110)
+	at med.webtest.MedicareSignupTest.validateSignupNewUser(MedicareSignupTest.java:46)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@id=&apos;country&apos;]&quot;}
+  (Session info: chrome=107.0.5304.122)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;ACER-NITRO-5&apos;, ip: &apos;192.168.50.58&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 107.0.5304.122, chrome: {chromedriverVersion: 107.0.5304.62 (1eec40d3a576..., userDataDir: C:\Users\kiran\AppData\Loca...}, goog:chromeOptions: {debuggerAddress: localhost:54046}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:virtualAuthenticators: true}
+Session ID: 1849b5b2d1be6a397a6582f581ebed42
+*** Element info: {Using=xpath, value=//input[@id=&apos;country&apos;]}
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+	at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:205)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:201)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+	... 31 more
+</pre></div></td>
+<td>33</td>
+<td>med.webtest.MedicareSignupTest@7d0b7e3c</td></tr>
+<tr>
+<td title='med.webtest.MedicareAdminTest.validateAddProduct()'><b>validateAddProduct</b><br>Test class: med.webtest.MedicareAdminTest<br>Parameters: {pageNumber=2, productBrand=udaytest, fileLocation=/UDWproductimage1.jpg, productName=udaytestproduct1, productCategory=udaytestcategory1, productDesc=This is a test product which can cure most of the issues., dropdownSelectValue=5, expProductBrand=udaytest, expProductQty=1000, productQty=1000, rowNumber=2, expProductPrice=₹ 10, productPrice=10.0, expProductName=udaytestproduct1}</td>
+<td><div><pre>java.lang.AssertionError: expected [udaytestproduct1] but found [vitamin]
+	at med.webpages.MedicareViewProductsPage.validateAdminProduct(MedicareViewProductsPage.java:104)
+	at med.webpages.MedicareAdminPage.validateAddNewProduct(MedicareAdminPage.java:77)
+	at med.webtest.MedicareAdminTest.validateAddProduct(MedicareAdminTest.java:54)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace197690005", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace197690005'><pre>java.lang.AssertionError: expected [udaytestproduct1] but found [vitamin]
+	at org.testng.Assert.fail(Assert.java:99)
+	at org.testng.Assert.failNotEquals(Assert.java:1037)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:140)
+	at org.testng.Assert.assertEquals(Assert.java:122)
+	at org.testng.Assert.assertEquals(Assert.java:629)
+	at org.testng.Assert.assertEquals(Assert.java:639)
+	at med.webpages.MedicareViewProductsPage.validateAdminProduct(MedicareViewProductsPage.java:104)
+	at med.webpages.MedicareAdminPage.validateAddNewProduct(MedicareAdminPage.java:77)
+	at med.webtest.MedicareAdminTest.validateAddProduct(MedicareAdminTest.java:54)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>6</td>
+<td>med.webtest.MedicareAdminTest@2cf3d63b</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.validateOrderPlacedInfo()'><b>validateOrderPlacedInfo</b><br>Test class: med.webtest.MedicareUserCheckoutTest</td>
+<td></td>
+<td>7</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.addProductCart()'><b>addProductCart</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, productBrand=Cipla, productQty=80, rowNumber=4, productName=Aceclofenac, productPrice=₹ 42}</td>
+<td></td>
+<td>2</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.validateProductFinalConf()'><b>validateProductFinalConf</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {expFinalTotal=₹ 118.0/-, expProductQty=1, expPurchasePrice=₹ 22.0/-, rowNumber=1, expGrandtotal=₹ 22.0/-, expProductName=Combiflame}</td>
+<td></td>
+<td>6</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareHomeTest.validateCategoryList()'><b>validateCategoryList</b><br>Test class: med.webtest.MedicareHomeTest<br>Parameters: udaytestcategory1</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareHomeTest@54c5a2ff</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.validateProductCart()'><b>validateProductCart</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {expProductBrand=Sun Pharma, expTotal=₹ 118.0/-, expCartBdgTot=₹ 118.0, expSubtotal=₹ 54.0 /-, expCartBdgQty=3, rowNumber=3, expProductPrice=₹ 54.0 /-, expProductDesc=A commonly used antibiotic for bacterial infection, expProductName=Amoxicillin}</td>
+<td></td>
+<td>2</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareHomeTest.validateCategoryList()'><b>validateCategoryList</b><br>Test class: med.webtest.MedicareHomeTest<br>Parameters: Analgesics</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareHomeTest@54c5a2ff</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserTest.validateCartNumbers()'><b>validateCartNumbers</b><br>Test class: med.webtest.MedicareUserTest<br>Parameters: {pageNumber=1, expCartBdgTot=₹ 22.0, expSubtotal=₹ 22.0 /-, productBrand=Cipla, expDelPdtConf=Your Cart is Empty, productName=Combiflame, dropdownSelectValue=5, expProductBrand=Cipla, expTotal=₹ 22.0/-, pdtCheckoutQty=1, productQty=50, expCartBdgQty=1, rowNumber=2, expProductPrice=₹ 22.0 /-, productPrice=₹ 22, expProductDesc=An antipyretic medicine used for fever, expProductName=Combiflame}</td>
+<td></td>
+<td>4</td>
+<td>med.webtest.MedicareUserTest@4b741d6d</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.validateProductCart()'><b>validateProductCart</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {expProductBrand=Cipla, expTotal=₹ 118.0/-, expCartBdgTot=₹ 118.0, expSubtotal=₹ 22.0 /-, expCartBdgQty=3, rowNumber=1, expProductPrice=₹ 22.0 /-, expProductDesc=An antipyretic medicine used for fever, expProductName=Combiflame}</td>
+<td></td>
+<td>2</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareViewProductTest.validateViewProductCategory()'><b>validateViewProductCategory</b><br>Test class: med.webtest.MedicareViewProductTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Sun Pharma, totalPages=1, productQty=45, category=Antibiotics, rowNumber=2, productName=Ciprofloxacin, productPrice=48}</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareViewProductTest@6e9175d8</td></tr>
+<tr>
+<td title='med.webtest.MedicareHomeTest.validateCategoryList()'><b>validateCategoryList</b><br>Test class: med.webtest.MedicareHomeTest<br>Parameters: Antipyretics</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareHomeTest@54c5a2ff</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.validateProductFinalConf()'><b>validateProductFinalConf</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {expFinalTotal=₹ 118.0/-, expProductQty=1, expPurchasePrice=₹ 42.0/-, rowNumber=2, expGrandtotal=₹ 42.0/-, expProductName=Aceclofenac}</td>
+<td></td>
+<td>6</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareViewProductTest.validateViewProductCategory()'><b>validateViewProductCategory</b><br>Test class: med.webtest.MedicareViewProductTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Cipla, totalPages=1, productQty=50, category=Antipyretics, rowNumber=2, productName=Combiflame, productPrice=22}</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareViewProductTest@6e9175d8</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.addProductCart()'><b>addProductCart</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, productBrand=Cipla, productQty=50, rowNumber=2, productName=Combiflame, productPrice=₹ 22}</td>
+<td></td>
+<td>2</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareHomeTest.validateMoreProductsMvCount()'><b>validateMoreProductsMvCount</b><br>Test class: med.webtest.MedicareHomeTest<br>Parameters: show/all/products, Medicare - All Products, 6 entries</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareHomeTest@54c5a2ff</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.addProductCart()'><b>addProductCart</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, productBrand=Sun Pharma, productQty=65, rowNumber=5, productName=Amoxicillin, productPrice=₹ 54}</td>
+<td></td>
+<td>3</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareHomeTest.validateMoreProductsMpCount()'><b>validateMoreProductsMpCount</b><br>Test class: med.webtest.MedicareHomeTest<br>Parameters: show/all/products, Medicare - All Products, 6 entries</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareHomeTest@54c5a2ff</td></tr>
+<tr>
+<td title='med.webtest.MedicareContactTest.validateContent()'><b>validateContent</b><br>Test class: med.webtest.MedicareContactTest<br>Parameters: This is an contact us page</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareContactTest@78e4deb0</td></tr>
+<tr>
+<td title='med.webtest.MedicareAboutTest.validateContent()'><b>validateContent</b><br>Test class: med.webtest.MedicareAboutTest<br>Parameters: This is an about us page</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareAboutTest@449a4f23</td></tr>
+<tr>
+<td title='med.webtest.MedicareHomeTest.validateCategoryList()'><b>validateCategoryList</b><br>Test class: med.webtest.MedicareHomeTest<br>Parameters: Antibiotics</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareHomeTest@54c5a2ff</td></tr>
+<tr>
+<td title='med.webtest.MedicareViewProductTest.validateViewProductCategory()'><b>validateViewProductCategory</b><br>Test class: med.webtest.MedicareViewProductTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Intas, totalPages=1, productQty=20, category=Analgesics, rowNumber=1, productName=Diclofenac, productPrice=30}</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareViewProductTest@6e9175d8</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserTest.validateCartInformation()'><b>validateCartInformation</b><br>Test class: med.webtest.MedicareUserTest<br>Parameters: 0, ₹ 0.0, Your Cart is Empty, /medicare/cart/show</td>
+<td></td>
+<td>1</td>
+<td>med.webtest.MedicareUserTest@4b741d6d</td></tr>
+<tr>
+<td title='med.webtest.MedicareHomeTest.validateMostViewedProductCount()'><b>validateMostViewedProductCount</b><br>Test class: med.webtest.MedicareHomeTest<br>Parameters: 5</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareHomeTest@54c5a2ff</td></tr>
+<tr>
+<td title='med.webtest.MedicareViewProductTest.validateViewProductCategory()'><b>validateViewProductCategory</b><br>Test class: med.webtest.MedicareViewProductTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Cipla, totalPages=1, productQty=80, category=Analgesics, rowNumber=2, productName=Aceclofenac, productPrice=42}</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareViewProductTest@6e9175d8</td></tr>
+<tr>
+<td title='med.webtest.MedicareContactTest.validateHeading()'><b>validateHeading</b><br>Test class: med.webtest.MedicareContactTest<br>Parameters: Contact Us</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareContactTest@78e4deb0</td></tr>
+<tr>
+<td title='med.webtest.MedicareViewProductTest.validateViewProductCategory()'><b>validateViewProductCategory</b><br>Test class: med.webtest.MedicareViewProductTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Sun Pharma, totalPages=1, productQty=65, category=Antibiotics, rowNumber=1, productName=Amoxicillin, productPrice=54}</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareViewProductTest@6e9175d8</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.validateProductCart()'><b>validateProductCart</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {expProductBrand=Cipla, expTotal=₹ 118.0/-, expCartBdgTot=₹ 118.0, expSubtotal=₹ 42.0 /-, expCartBdgQty=3, rowNumber=2, expProductPrice=₹ 42.0 /-, expProductDesc=A muscle relaxant medicine, expProductName=Aceclofenac}</td>
+<td></td>
+<td>2</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserTest.validateCartNumbers()'><b>validateCartNumbers</b><br>Test class: med.webtest.MedicareUserTest<br>Parameters: {pageNumber=1, expCartBdgTot=₹ 66.0, expSubtotal=₹ 66.0 /-, productBrand=Cipla, expDelPdtConf=Your Cart is Empty, productName=Combiflame, dropdownSelectValue=5, expProductBrand=Cipla, expTotal=₹ 66.0/-, pdtCheckoutQty=3, productQty=50, expCartBdgQty=1, rowNumber=2, expProductPrice=₹ 22.0 /-, productPrice=₹ 22, expProductDesc=An antipyretic medicine used for fever, expProductName=Combiflame}</td>
+<td></td>
+<td>6</td>
+<td>med.webtest.MedicareUserTest@4b741d6d</td></tr>
+<tr>
+<td title='med.webtest.MedicareAdminTest.validateAddCategory()'><b>validateAddCategory</b><br>Test class: med.webtest.MedicareAdminTest<br>Parameters: udaytestcategory1, This is a general medicine category and be available to all.</td>
+<td></td>
+<td>7</td>
+<td>med.webtest.MedicareAdminTest@2cf3d63b</td></tr>
+<tr>
+<td title='med.webtest.MedicareLoginTest.validateUserLoginSucess()'><b>validateUserLoginSucess</b><br>Test class: med.webtest.MedicareLoginTest<br>Parameters: kn@gmail.com, 12345, Kavita Nigam</td>
+<td></td>
+<td>2</td>
+<td>med.webtest.MedicareLoginTest@15bb5034</td></tr>
+<tr>
+<td title='med.webtest.MedicareUserCheckoutTest.validateProductFinalConf()'><b>validateProductFinalConf</b><br>Test class: med.webtest.MedicareUserCheckoutTest<br>Parameters: {expFinalTotal=₹ 118.0/-, expProductQty=1, expPurchasePrice=₹ 54.0/-, rowNumber=3, expGrandtotal=₹ 54.0/-, expProductName=Amoxicillin}</td>
+<td></td>
+<td>6</td>
+<td>med.webtest.MedicareUserCheckoutTest@470734c3</td></tr>
+<tr>
+<td title='med.webtest.MedicareLoginTest.validateUserLoginSucess()'><b>validateUserLoginSucess</b><br>Test class: med.webtest.MedicareLoginTest<br>Parameters: vk@gmail.com, admin, Vikas Kashyap</td>
+<td></td>
+<td>3</td>
+<td>med.webtest.MedicareLoginTest@15bb5034</td></tr>
+<tr>
+<td title='med.webtest.MedicareHomeTest.validateMostPurchasedProductCount()'><b>validateMostPurchasedProductCount</b><br>Test class: med.webtest.MedicareHomeTest<br>Parameters: 5</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareHomeTest@54c5a2ff</td></tr>
+<tr>
+<td title='med.webtest.MedicareViewProductTest.validateViewProductCategory()'><b>validateViewProductCategory</b><br>Test class: med.webtest.MedicareViewProductTest<br>Parameters: {dropdownSelectValue=5, pageNumber=1, totalProducts=2, productBrand=Cipla, totalPages=1, productQty=50, category=Antipyretics, rowNumber=1, productName=Paracetamol, productPrice=18}</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareViewProductTest@6e9175d8</td></tr>
+<tr>
+<td title='med.webtest.MedicareAboutTest.validateHeading()'><b>validateHeading</b><br>Test class: med.webtest.MedicareAboutTest<br>Parameters: About Us</td>
+<td></td>
+<td>0</td>
+<td>med.webtest.MedicareAboutTest@449a4f23</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='med.webtest.MedicareAdminTest.validateEditProduct()'><b>validateEditProduct</b><br>Test class: med.webtest.MedicareAdminTest</td>
+<td><div><pre>java.lang.Throwable: Method MedicareAdminTest.validateEditProduct(java.util.HashMap)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b] depends on not successfully finished methods
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace609583379", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace609583379'><pre>java.lang.Throwable: Method MedicareAdminTest.validateEditProduct(java.util.HashMap)[pri:0, instance:med.webtest.MedicareAdminTest@2cf3d63b] depends on not successfully finished methods
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:102)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>0</td>
+<td>med.webtest.MedicareAdminTest@2cf3d63b</td></tr>
+</table><p>
+</body>
+</html>
